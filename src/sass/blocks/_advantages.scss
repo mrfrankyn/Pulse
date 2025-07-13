@@ -1,0 +1,39 @@
+.advantages {
+    padding: 71px 0;
+    &__header {
+        font-weight: 700;
+        font-size: 30px;
+        text-align: center;
+        color: $second-text-color;
+        margin: 0;
+    }
+    &__wrapper {
+        display: flex;
+        max-width: 933px;
+        justify-content: space-between;
+        margin: 0 auto;
+        margin-top: 73px;
+    }
+    &__item {
+        width: 242px;
+    }
+    &__img {
+        display: block;
+        margin: 0 auto;
+    }
+    &__subheader {
+        font-weight: 700;
+        font-size: 18px;
+        text-align: center;
+        margin-top: 35px;
+    }
+    &__descr {
+        text-align: center;
+        font-weight: 300;
+        font-size: 14px;
+        margin-top: 22px;
+        span {
+            color: red;
+        }
+    }
+}
